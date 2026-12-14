@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="alex-sanr-github-banner.png"
+       alt="ALEX SANR — Dream. Create. Share."
+       width="100%">
+</p>
 ALEX SANR
 
 Independent Software Developer | AI & Digital Products
