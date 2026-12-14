@@ -1,10 +1,12 @@
-👋 Hi, I'm ALEX SANR
+ALEX SANR
 
 Independent Software Developer | AI & Digital Products
 
-I create digital products that bring together technology, creativity and innovation.
+Dream. Create. Share.
 
-My focus is on building practical software solutions, communication platforms and AI-powered music projects.
+I build digital products where technology meets creativity.
+
+My work focuses on software development, communication platforms, artificial intelligence and music technology.
 
 ---
 
@@ -12,41 +14,47 @@ My focus is on building practical software solutions, communication platforms an
 
 📞 FamilyCall
 
-A family communication platform designed for private communication and internal internet calls.
+Private Family Communication Platform
 
-- Video communication
-- WebRTC technology
+A project focused on convenient communication between family members through internet calls.
+
+- Video calls
+- WebRTC
 - TURN infrastructure
 - Progressive Web App (PWA)
 
 🎵 AlexSanrMusic
 
-An AI-powered music creation project combining music, technology and digital creativity.
+AI Music & Digital Creativity
+
+My independent music project combining artificial intelligence, original music and digital technologies.
 
 - AI-assisted music creation
-- Original music and songwriting
+- Original songs and albums
 - Digital music platform
+- Multilingual content (UA / RU / EN)
 
-🌐 Website: https://alexsanrmusic.github.io/
+🌐 Website: "alexsanrmusic.github.io" (https://alexsanrmusic.github.io/)
 
 ---
 
-💻 Areas of Interest
+💻 Areas of Focus
 
 - Software Development
 - Artificial Intelligence
-- Mobile & Web Applications
+- Web Applications
 - Communication Technologies
-- Music Technology & Digital Creativity
+- Music Technology
+- Digital Product Development
 
 ---
 
-🌍 About My Work
+🌍 My Philosophy
 
-I believe in turning ideas into real products.
+Ideas become meaningful when they become real.
 
-I enjoy exploring new technologies, solving practical problems and building projects from concept to implementation.
+I enjoy building, experimenting, learning and turning concepts into working digital products.
 
 ---
 
-✨ Dream. Create. Share.
+ALEX SANR — Dream. Create. Share.
